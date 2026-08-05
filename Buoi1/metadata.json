@@ -1,0 +1,6 @@
+{
+  "name": "AURA - Thời Trang Nam & Nữ",
+  "description": "Landing page thời trang hiện đại, tối giản và sang trọng cho thương hiệu áo thời trang cao cấp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
